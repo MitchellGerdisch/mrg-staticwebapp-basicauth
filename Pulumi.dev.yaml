@@ -1,0 +1,5 @@
+config:
+  azure-native:location: westus2
+  mrg-staticwebapp-basicauth:basicAuthVersion: "2"
+environment:
+  - cloud-access/azure-access
